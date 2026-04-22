@@ -1,0 +1,26 @@
+1) Inline css should never be used why ?
+we are styling particular element in the same line
+
+example:
+<h1 style="color: red">📘 The Code Magazine</h1>
+
+2)  Internal CSS: In the same html page we are styling using style tag
+
+example:
+  <head>
+    <meta charset="UTF-8" />
+    <title>The Basic Language of the web: HTML</title>
+    <style>
+      h1 {
+        color: blue;
+      }
+    </style>
+  </head>
+  
+3) External CSS: We create separate css file for styling where we use link tag to connect html with css inside head tag
+
+
+
+---> Using id as selector we cannot have the same id name for other elements to overcome this we need to go for class as selector so that we can specifiy the elements we want to style
+ 
+

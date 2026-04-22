@@ -21,6 +21,11 @@ example:
 
 
 
----> Using id as selector we cannot have the same id name for other elements to overcome this we need to go for class as selector so that we can specifiy the elements we want to style
+---> Using id as selector we cannot have the same id name for other elements to overcome this we need to go for class as selector so that we can specifiy the elements 
+we want to style
+
+---> PSEUDO class
+
+
  
 

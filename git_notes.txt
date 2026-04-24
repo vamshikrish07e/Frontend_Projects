@@ -1,0 +1,137 @@
+1) Command to delete branch after succesfull merge:  git push origin --delete feature/new-styling
+
+
+✅ Full Workflow Step-by-Step
+1️⃣ Start from latest main branch
+git checkout main
+git pull origin main
+
+(Use master if your repo uses master)
+
+➡ Always start fresh.
+
+2️⃣ Create new branch
+git checkout -b feature/login-page
+
+➡ New task = new branch
+
+3️⃣ Write code
+
+Make your changes in VS Code.
+
+4️⃣ Check changes
+git status
+5️⃣ Add files
+git add .
+6️⃣ Commit with clear message
+git commit -m "Add responsive login page UI"
+
+Good commit messages:
+
+✅ Fix cart total bug
+✅ Add JWT authentication
+✅ Improve mobile navbar layout
+
+Bad:
+
+❌ changes
+❌ updated
+
+7️⃣ Push branch
+git push -u origin feature/login-page
+8️⃣ Create Pull Request on GitHub
+
+Compare:
+
+base = main
+compare = feature/login-page
+
+Then create PR.
+
+9️⃣ Code Review + Merge
+
+Team lead / reviewer checks code.
+
+Then merge to main.
+
+🔟 Cleanup after merge
+git checkout main
+git pull origin main
+git branch -d feature/login-page
+💼 Real Team Branch Naming
+Features
+feature/user-profile
+feature/payment-gateway
+feature/search-filter
+Bug fixes
+bugfix/login-error
+bugfix/header-alignment
+Hotfix (urgent production issue)
+hotfix/payment-timeout
+🔥 Important Rules Developers Follow
+❌ Never push broken code
+
+Test first.
+
+❌ Never commit secrets
+
+Don’t commit:
+
+passwords
+API keys
+.env
+
+Use .gitignore
+
+✅ Pull before starting work
+git pull origin main
+
+Avoid conflicts.
+
+✅ Small commits > giant commits
+
+Bad:
+
+3 weeks of code in one commit
+
+Good:
+
+Add login form
+Fix validation
+Improve button styling
+🔥 Git Commands You Must Know
+Check branch
+git branch
+Switch branch
+git checkout main
+Pull latest code
+git pull
+Push code
+git push
+View history
+git log --oneline
+🧠 What Interviewers Like Hearing
+
+If asked Git workflow:
+
+I usually create feature branches from main, develop changes there, commit with meaningful messages, push to remote, create pull requests, participate in code reviews, and merge after approval.
+
+That sounds professional.
+
+🎯 For Frontend Developers
+
+Typical daily flow:
+
+git checkout main
+git pull
+git checkout -b feature/navbar-redesign
+# code
+git add .
+git commit -m "Redesign navbar for mobile"
+git push -u origin feature/navbar-redesign
+🚀 If you master only 5 commands, learn:
+git status
+git add .
+git commit -m ""
+git pull
+git push
